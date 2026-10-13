@@ -1,0 +1,6 @@
+{
+  "name": "CampusBuddy",
+  "description": "Your complete college life guide: find tiffin services, gyms, first-year survival guides, study notes, and campus events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
